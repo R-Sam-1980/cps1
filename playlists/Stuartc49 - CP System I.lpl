@@ -9,7 +9,7 @@
   "sort_mode": 2,
   "items": [
     {
-      "path": "X:\\roms\\fbn\\cps1\\1941.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/1941.zip",
       "label": "# - 1941 反击战",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -17,7 +17,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\striderj.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/striderj.zip",
       "label": "C - 出击飞龙",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -25,7 +25,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\punisher.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/punisher.zip",
       "label": "C - 惩罚者",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -33,7 +33,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\cawing.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/cawing.zip",
       "label": "C - 雌虎战机",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -41,7 +41,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\ghouls.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/ghouls.zip",
       "label": "D - 大魔界村",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -49,7 +49,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\sf2ce.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/sf2ce.zip",
       "label": "J - 街头霸王2 四大天王",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -57,7 +57,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\sf2.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/sf2.zip",
       "label": "J - 街头霸王2 天下斗士",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -65,7 +65,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\sf2hf.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/sf2hf.zip",
       "label": "J - 街头霸王2 战斗宣言",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -73,7 +73,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\ffight.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/ffight.zip",
       "label": "K - 快打旋风",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -81,7 +81,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\dino.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/dino.zip",
       "label": "K - 恐龙快打",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -89,7 +89,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\megaman.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/megaman.zip",
       "label": "L - 洛克人 力量之战(CPS-1版)",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -97,15 +97,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\qad.zip",
-      "label": "L - 龙之迷题",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "BC181DDF|crc",
-      "db_name": "Stuartc49 - CP System I.lpl"
-    },
-    {
-      "path": "X:\\roms\\fbn\\cps1\\kod.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/kod.zip",
       "label": "L - 龙王战士",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -113,15 +105,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\cworld2j.zip",
-      "label": "M - 冒险问答 卡普空世界2",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "319BF022|crc",
-      "db_name": "Stuartc49 - CP System I.lpl"
-    },
-    {
-      "path": "X:\\roms\\fbn\\cps1\\captcomm.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/captcomm.zip",
       "label": "M - 名将",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -129,7 +113,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\nemo.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/nemo.zip",
       "label": "M - 梦幻冒险",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -137,7 +121,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\msword.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/msword.zip",
       "label": "M - 魔法剑 英雄的幻想",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -145,7 +129,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\pnickj.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/pnickj.zip",
       "label": "M - 魔法方块",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -153,7 +137,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\pang3.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/pang3.zip",
       "label": "M - 魔鬼气泡3",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -161,7 +145,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\3wonders.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/3wonders.zip",
       "label": "Q - 奇迹三世界",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -169,7 +153,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\mtwins.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/mtwins.zip",
       "label": "S - 双麒儿",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -177,7 +161,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\forgottn.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/forgottn.zip",
       "label": "S - 失落的世界",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -185,7 +169,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\sfzch.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/sfzch.zip",
       "label": "S - 少年街霸(CPS-1版)",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -193,7 +177,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\slammast.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/slammast.zip",
       "label": "S - 摔角霸王[1]",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -201,7 +185,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\mbombrd.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/mbombrd.zip",
       "label": "S - 摔角霸王[1 Duo] 最终之战",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -209,7 +193,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\dynwar.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/dynwar.zip",
       "label": "T - 吞食天地[1] 王朝战争",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -217,7 +201,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\wof.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/wof.zip",
       "label": "T - 吞食天地[2] 赤壁之战",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -225,7 +209,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\willow.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/willow.zip",
       "label": "W - 威洛之旅",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -233,7 +217,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\varth.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/varth.zip",
       "label": "W - 威虎战机 雷暴行动",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -241,15 +225,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\qtono2j.zip",
-      "label": "W - 问答 信长之野望2",
-      "core_path": "DETECT",
-      "core_name": "DETECT",
-      "crc32": "847A5C2B|crc",
-      "db_name": "Stuartc49 - CP System I.lpl"
-    },
-    {
-      "path": "X:\\roms\\fbn\\cps1\\knights.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/knights.zip",
       "label": "Y - 圆桌骑士",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -257,7 +233,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\unsquad.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/unsquad.zip",
       "label": "Z - 战区88",
       "core_path": "DETECT",
       "core_name": "DETECT",
@@ -265,7 +241,7 @@
       "db_name": "Stuartc49 - CP System I.lpl"
     },
     {
-      "path": "X:\\roms\\fbn\\cps1\\mercs.zip",
+      "path": "~/Library/Caches/RetroArch/roms/fbn/cps1/mercs.zip",
       "label": "Z - 战场之狼2",
       "core_path": "DETECT",
       "core_name": "DETECT",

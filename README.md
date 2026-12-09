@@ -1,15 +1,15 @@
 # Windows 端 RetroArch 使用的 CPS-1 街机游戏列表资源
 
 
-## 分支：ra-playlist-windows
+## 分支：ra-playlist-apple-tv
 
-- 所有的图片文件使用 python 脚本从 duxiuxing/cps1-db 分支拷贝过来
+- 所有的图片文件从 ra-playlist-windows 分支合并过来
 - 所有的游戏列表文件（.lpl 格式）使用 python 脚本生成
 
 
 ## ROM 文件
 
-游戏列表文件里配置的 ROM 文件所在目录：X:\\roms\\fbn\\cps1
+游戏列表文件里配置的 ROM 文件所在目录：~/Library/Caches/RetroArch/roms/fbn/cps1
 
 
 ## Capcom - CP System I.lpl
