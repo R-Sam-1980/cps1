@@ -41,7 +41,7 @@
 30 | willow.zip | 933DD83A | Willow | 威洛之旅
 31 | wof.zip | DC01687D | Warriors of Fate | 吞食天地 赤壁之战
 
-Wii 端最新版的 RetroArch 存在较明显的兼容性和稳定性问题，测试表明，最新 1.22.2 版本的核心文件 fbalpha2012_cps1_libretro_wii.dol 在访问 USB 设备的时候经常出错，频繁读写存档会造成程序崩溃甚至死机。因此大部分情况下，更推荐使用 **SS‑Hexaeco** 里的核心文件 Arcade CPS1.dol 来加载以上的 ROM 文件。
+Wii 端最新版的 RetroArch 存在较明显的兼容性和稳定性问题，测试表明，1.22.2 版本的核心文件 fbalpha2012_cps1_libretro_wii.dol 在访问 USB 设备的时候经常出错，频繁读写存档会造成程序崩溃甚至死机。因此大部分情况下，更推荐使用 **SS‑Hexaeco** 里的核心文件 Arcade CPS1.dol 来加载以上的 ROM 文件。
 
 > **SS‑Hexaeco**（又称 RA‑Hexaeco），其中 SS = SuperrSonic，是这个改版作者的网名，Hexaeco 是项目名。它是专门给破解 Wii 主机定制的 RetroArch 民间改版，是 Wii 复古模拟器圈很有名的整合包。
 
