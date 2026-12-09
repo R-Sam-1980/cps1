@@ -41,6 +41,10 @@
 
 ![Ring - CP System I](./assets/xmb/monochrome/png/Ring%20-%20CP%20System%20I.png)
 
+- 本列表不包含以下 3 个日文游戏：
+    - L - 龙之迷题
+    - M - 冒险问答 卡普空世界2
+    - W - 问答 信长之野望2
 - 缩略图
     - 所在目录：thumbnails > Ring - CP System I
     - 图片文件和 ROM 文件同名
