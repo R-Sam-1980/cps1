@@ -4,7 +4,7 @@
   <author>SuperrSonic &amp; R-Sam</author>
   <version>USB</version>
   <release_date>20220508</release_date>
-  <short_description>Capcom Play System 1 Emulator</short_description>
+  <short_description>Capcom Play System I Emulator</short_description>
   <long_description>Willow
 
 - Developer: Capcom
@@ -16,7 +16,7 @@
 Website: https://github.com/R-Sam-1980/cps1</long_description>
   <ahb_access/>
   <arguments>
-    <arg>usb:/arcade/fba/cps1</arg>
+    <arg>usb:/roms/fba/cps1</arg>
     <arg>willow.zip</arg>
     <arg>usb:/private/C1MOD/willow.cfg</arg>
   </arguments>
