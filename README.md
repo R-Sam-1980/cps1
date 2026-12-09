@@ -1,4 +1,4 @@
-# CPS1 街机游戏 ROM 文件整理
+# CPS-1 街机游戏 ROM 文件整理
 
 1G1R 是 one Game one ROM 的缩写，意思是一个游戏只选取一个最佳版本的 ROM 文件。
 
