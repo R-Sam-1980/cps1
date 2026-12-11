@@ -24,12 +24,10 @@
 - 包装封面
     - 文件夹：Named_Boxarts
     - 图片宽高：512x700
-- 内容图标
-    - 文件夹：Named_Logos
-    - 图片宽高：400x200
+- 不支持内容图标
 - 截屏
     - 文件夹：Named_Snaps
-    - 图片宽高：384x224 或 224x384
+    - 图片宽高：480x360
 - 起始屏幕
     - 文件夹：Named_Titles
     - 图片宽高：384x224 或 224x384
@@ -52,13 +50,10 @@
     - 文件夹：Named_Boxarts
     - 图片宽高：600x600
     - 来源：<https://db.hfsplay.fr>
-- 内容图标
-    - 文件夹：Named_Logos
-    - 图片宽高：200x200
-    - 来源：<https://db.hfsplay.fr>
+- 不支持内容图标
 - 截屏
     - 文件夹：Named_Snaps
-    - 图片宽高：384x224 或 224x384
+    - 图片宽高：480x360
 - 起始屏幕
     - 文件夹：Named_Titles
     - 图片宽高：384x224 或 224x384
@@ -77,12 +72,10 @@
     - 文件夹：Named_Boxarts
     - 图片宽高：600x745
     - 来源：<https://emumovies.com/files/file/5512-capcom-arcade-25d-custom-box-fronts>
-- 内容图标
-    - 文件夹：Named_Logos
-    - 图片宽高：400x200
+- 不支持内容图标
 - 截屏
     - 文件夹：Named_Snaps
-    - 图片宽高：384x224 或 224x384
+    - 图片宽高：480x360
 - 起始屏幕
     - 文件夹：Named_Titles
     - 图片宽高：384x224 或 224x384
