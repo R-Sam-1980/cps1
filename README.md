@@ -1,4 +1,4 @@
-# Windows 端 RetroArch 使用的 CPS-1 街机游戏列表资源
+# Apple TV 端 RetroArch 使用的 CPS-1 街机游戏列表资源
 
 
 ## 分支：ra-playlist-apple-tv
