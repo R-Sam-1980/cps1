@@ -3,8 +3,8 @@
 
 ## 分支：ra-playlist-ps3
 
-- 所有的图片文件使用 python 脚本从 duxiuxing/cps1-db 分支拷贝过来
-- 所有的游戏列表文件（.lpl 格式）使用 python 脚本生成
+- 所有的图片文件使用 cps1_ra_playlist.py 从 duxiuxing/cps1-db 分支拷贝过来
+- 所有的游戏列表文件（.lpl 格式）使用 cps1_ra_playlist.py 生成
 
 
 ## ROM 文件
