@@ -5,9 +5,9 @@
   <version>1.22.2-SD</version>
   <release_date>20251120</release_date>
   <short_description>Capcom Play System I Emulator</short_description>
-  <long_description>- Emulator for CPS-1 games based on RetroArch
-- Based on a snapshot of the FB Alpha codebase from 2012
+  <long_description>- Emulator for CPS-1 games based on RetroArch Wii
 - Compatible with FB Alpha v0.2.97.29 ROM sets
+- Curated and organized by R-Sam
 
 Website: https://github.com/R-Sam-1980/cps1</long_description>
   <ahb_access/>
