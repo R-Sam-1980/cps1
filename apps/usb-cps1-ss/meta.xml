@@ -5,10 +5,11 @@
   <version>USB</version>
   <release_date>20220508</release_date>
   <short_description>Capcom Play System I Emulator</short_description>
-  <long_description>- Mod By RunningSnakes based on RA-SS Hexaeco
-- Emulator for CPS-1 games
-- Based on a snapshot of the FB Alpha codebase from 2012
+  <long_description>- Emulator for CPS-1 games based on RA-SS Hexaeco
 - Compatible with FB Alpha v0.2.97.29 ROM sets
+- Curated and organized by R-Sam
+- Thanks so much to RunningSnakes
+  for sharing the SS-Hexaeco Mod 2025.7z
 
 Website: https://github.com/R-Sam-1980/cps1</long_description>
   <ahb_access/>
